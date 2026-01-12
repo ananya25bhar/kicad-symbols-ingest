@@ -1,0 +1,8 @@
+# Node modules
+node_modules/
+
+# SQLite database
+db/symbols.db
+
+# Logs
+*.log
